@@ -1,0 +1,1308 @@
+
+/* =================================
+   GLOBAL SETTINGS
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #0B172A;
+    color: #F1F6F8;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+header {
+    width: 100%;
+}
+
+nav {
+    width: 100%;
+    min-height: 75px;
+    padding: 12px 25px;
+    background-color: #052947;
+
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 20px;
+
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.30);
+    position: relative;
+}
+
+.nav-item1 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    text-decoration: none;
+}
+
+.nav-item1 h3 {
+    font-size: 26px;
+    font-weight: bold;
+    color: #5BC0BE;
+    margin: 0;
+}
+
+.option {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    margin-left: 15px;
+}
+
+.nav-item2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    margin-right: 15px;
+    justify-self: end;
+}
+
+.l1,
+.l2,
+.enroll,
+.active-link {
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 35px;
+    padding: 10px;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.l1,
+.l2 {
+    color: #4AB2D4;
+}
+
+.active-link {
+    color: #153653;
+    background-color: #FFFFFF;
+}
+
+.enroll {
+    color: #153653;
+    background-color: #4AB2D4;
+}
+
+.l1:hover {
+    background-color: #FFFFFF;
+    color: #0B172A;
+}
+
+.l2:hover {
+    background-color: #184C5E;
+}
+
+.enroll:hover {
+    background-color: #FFFFFF;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.threat-hero {
+    min-height: 440px;
+    padding: 80px 10%;
+
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.76),
+            rgba(0, 0, 0, 0.76)
+        ),
+        url("../Images/threats-hero.jfif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-label,
+.section-label {
+    display: inline-block;
+    color: #5BC0BE;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin: 0 0 20px;
+    color: #FFFFFF;
+}
+
+.hero-content h1 span {
+    color: #5BC0BE;
+}
+
+.hero-content p {
+    max-width: 700px;
+    color: #D5DCEB;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-button,
+.cta-button {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 35px;
+    background-color: #5BC0BE;
+    color: #0B172A;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover,
+.cta-button:hover {
+    background-color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   INTRODUCTION SECTION
+================================= */
+
+.threat-intro {
+    padding: 80px 10%;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 55px;
+
+    background-color: #0B172A;
+}
+
+.intro-content h2 {
+    font-size: 33px;
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+
+.intro-content p {
+    color: #B8C9DD;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.intro-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+}
+
+/* =================================
+   SECTION HEADINGS
+================================= */
+
+.section-heading {
+    max-width: 720px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 0 0 15px;
+}
+
+.section-heading p {
+    color: #B8C9DD;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+
+/* =================================
+   COMMON CYBER THREATS
+================================= */
+
+.cyber-threats {
+    padding: 85px 8%;
+    background-color: #10243B;
+}
+
+.threat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Main Card */
+
+.threat-card {
+    min-height: 420px;
+    perspective: 1000px;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+/* Inner Flip Container */
+
+.threat-card-inner {
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+
+    position: relative;
+
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease;
+}
+
+/* Flip Effect */
+
+.threat-card:hover .threat-card-inner,
+.threat-card:focus .threat-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Front and Back */
+
+.threat-card-front,
+.threat-card-back {
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+
+    padding: 30px 25px;
+
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: #0B172A;
+    border: 1px solid #35415F;
+    border-radius: 35px;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    overflow: hidden;
+}
+
+/* Front Face */
+
+.threat-card-front {
+    justify-content: center;
+    align-items: flex-start;
+
+    transition: border-color 0.3s ease;
+}
+
+.threat-card:hover .threat-card-front {
+    border-color: #5BC0BE;
+}
+
+.threat-card-front h3 {
+    font-size: 25px;
+    margin: 25px 0 15px;
+}
+
+.threat-card-front p {
+    color: #B8C9DD;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.flip-prompt {
+    margin-top: auto;
+    padding-top: 20px;
+
+    color: #5BC0BE;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Back Face */
+
+.threat-card-back {
+    transform: rotateY(180deg);
+    border-color: #5BC0BE;
+    justify-content: flex-start;
+}
+
+.threat-card-back h3 {
+    font-size: 23px;
+    margin: 0 0 15px;
+    color: #5BC0BE;
+}
+
+.threat-card-back > p {
+    color: #B8C9DD;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 0 20px;
+}
+
+/* Threat Number */
+
+.threat-number {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background-color: #184C5E;
+    color: #5BC0BE;
+
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Warning Signs */
+
+.warning-signs {
+    margin-top: 10px;
+    padding-top: 15px;
+    border-top: 1px solid #35415F;
+}
+
+.warning-signs h4 {
+    color: #5BC0BE;
+    font-size: 15px;
+    margin: 0 0 12px;
+}
+
+.warning-signs ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.warning-signs li {
+    color: #B8C9DD;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+/* Threat Category */
+
+.threat-tag {
+    display: inline-block;
+    align-self: flex-start;
+
+    margin-top: auto;
+    padding: 9px 12px;
+
+    background-color: #184C5E;
+    color: #5BC0BE;
+
+    border-radius: 35px;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* =================================
+   PROTECTION SECTION
+================================= */
+
+.protection-section {
+    padding: 85px 8%;
+    background-color: #0B172A;
+}
+
+.protection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.protection-card {
+    padding: 30px;
+    background-color: #10243B;
+    border: 1px solid #35415F;
+    border-radius: 35px;
+
+    transition: 0.3s ease;
+}
+
+.protection-card:hover {
+    transform: translateY(-6px);
+    border-color: #5BC0BE;
+}
+
+.protection-number {
+    color: #5BC0BE;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.protection-card h3 {
+    font-size: 19px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.protection-card p {
+    color: #B8C9DD;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* =================================
+   INCIDENT RESPONSE
+================================= */
+
+.incident-section {
+    padding: 85px 10%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+
+    background-color: #10243B;
+}
+
+.incident-content h2 {
+    font-size: 35px;
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+
+.incident-content p {
+    color: #B8C9DD;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.incident-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.incident-step {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    align-items: start;
+    gap: 15px;
+
+    padding: 20px;
+
+    background-color: #0B172A;
+    border: 1px solid #35415F;
+    border-radius: 35px;
+}
+
+.incident-step > span {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 35px;
+    background-color: #184C5E;
+    color: #5BC0BE;
+
+    font-weight: bold;
+}
+
+.incident-step h3 {
+    margin: 5px 0 8px;
+    font-size: 17px;
+}
+
+.incident-step p {
+    margin: 0;
+    color: #B8C9DD;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   ETHICAL RESPONSIBILITY
+================================= */
+
+.ethical-section {
+    padding: 85px 10%;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.78),
+            rgba(0, 0, 0, 0.78)
+        ),
+        url("../Images/ethical-security.jfif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.ethical-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.ethical-content h2 {
+    font-size: 36px;
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+
+.ethical-content p {
+    color: #D5DCEB;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.ethical-button {
+    display: inline-block;
+    padding: 14px 24px;
+
+    border: 1px solid #5BC0BE;
+    border-radius: 35px;
+
+    color: #5BC0BE;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.ethical-button:hover {
+    background-color: #5BC0BE;
+    color: #0B172A;
+}
+
+
+/* =================================
+   FINAL CTA
+================================= */
+
+.threat-cta {
+    padding: 75px 10%;
+    text-align: center;
+    background-color: #052947;
+}
+
+.threat-cta h2 {
+    font-size: 32px;
+    margin: 0 0 15px;
+}
+
+.threat-cta p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+
+    color: #D5DCEB;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+    background-color: #052947;
+    width: 100%;
+    padding: 50px 60px 20px;
+    border-top: 2px solid #4ab2d4;
+
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+
+    color: white;
+}
+
+/* Footer Main Content */
+
+.footer-content {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+
+    gap: 60px;
+}
+
+/* Brand Information */
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-brand h2 {
+    color: #4ab2d4;
+    font-size: 30px;
+    margin: 0;
+}
+
+.footer-brand h4 {
+    color: white;
+    margin: 0;
+    font-size: 16px;
+}
+
+.footer-brand p {
+    color: #D5DCEB;
+    line-height: 1.7;
+    max-width: 350px;
+    margin: 0;
+}
+
+/* Footer Links */
+
+.footer-links,
+.footer-learning {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.footer-links h3,
+.footer-learning h3 {
+    color: #4ab2d4;
+    font-size: 20px;
+    margin: 0 0 8px;
+}
+
+.footer-links a,
+.footer-learning a {
+    color: #D5DCEB;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effects */
+
+.footer-links a:hover,
+.footer-learning a:hover {
+    color: #FFFFFF;
+    transform: translateX(5px);
+}
+
+/* Copyright Section */
+
+.footer-bottom {
+    border-top: 1px solid #35415F;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #D5DCEB;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+
+/* =================================
+   TABLETS AND SMALL LAPTOPS
+================================= */
+
+@media (max-width: 1100px) {
+
+    /* Navigation */
+
+    nav {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 15px;
+    }
+
+    .nav-item1 {
+        justify-content: center;
+    }
+
+    .option {
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .nav-item2 {
+        justify-self: center;
+        justify-content: center;
+        margin-right: 0;
+    }
+
+
+    /* Hero Section */
+
+    .threat-hero {
+        padding: 70px 7%;
+    }
+
+
+    /* Cyber Threats */
+
+    .cyber-threats {
+        padding: 75px 6%;
+    }
+
+    .threat-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+
+    .threat-card,
+    .threat-card-inner,
+    .threat-card-front,
+    .threat-card-back {
+        min-height: 430px;
+    }
+
+
+    /* Protection Section */
+
+    .protection-section {
+        padding: 75px 6%;
+    }
+
+    .protection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* Incident Response */
+
+    .incident-section {
+        padding: 75px 7%;
+        gap: 35px;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding: 45px 35px 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+
+/* =================================
+   TABLETS
+================================= */
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+
+    nav {
+        padding: 15px;
+    }
+
+    .nav-item1 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .option {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-item2 {
+        gap: 15px;
+    }
+
+    .l1,
+    .l2,
+    .enroll,
+    .active-link {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+
+    /* Hero Section */
+
+    .threat-hero {
+        min-height: 380px;
+        padding: 60px 7%;
+        background-position: center;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+
+    /* Introduction */
+
+    .threat-intro {
+        padding: 65px 7%;
+        gap: 30px;
+    }
+
+    .intro-content h2 {
+        font-size: 29px;
+        text-align: center;
+    }
+
+    .intro-content p {
+        font-size: 15px;
+    }
+
+
+    /* Section Headings */
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .section-heading p {
+        font-size: 15px;
+    }
+
+
+    /* Cyber Threats */
+
+    .cyber-threats {
+        padding: 65px 6%;
+    }
+
+    .threat-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .threat-card,
+    .threat-card-inner,
+    .threat-card-front,
+    .threat-card-back {
+        min-height: 440px;
+    }
+
+    .threat-card-front,
+    .threat-card-back {
+        padding: 25px 20px;
+    }
+
+    .threat-card-front h3 {
+        font-size: 22px;
+    }
+
+    .threat-card-back h3 {
+        font-size: 20px;
+    }
+
+
+    /* Protection Section */
+
+    .protection-section {
+        padding: 65px 6%;
+    }
+
+    .protection-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .protection-card {
+        padding: 25px;
+    }
+
+
+    /* Incident Response */
+
+    .incident-section {
+        padding: 65px 7%;
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .incident-content h2 {
+        font-size: 30px;
+    }
+
+
+    /* Ethical Responsibility */
+
+    .ethical-section {
+        padding: 65px 7%;
+    }
+
+    .ethical-content h2 {
+        font-size: 30px;
+    }
+
+    .ethical-content p {
+        font-size: 15px;
+    }
+
+
+    /* Final CTA */
+
+    .threat-cta {
+        padding: 60px 7%;
+    }
+
+    .threat-cta h2 {
+        font-size: 28px;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding: 40px 30px 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* =================================
+   MOBILE PHONES
+================================= */
+
+@media (max-width: 480px) {
+
+    /* Navigation */
+
+    nav {
+        padding: 15px 10px;
+        gap: 12px;
+    }
+
+    .nav-item1 h3 {
+        font-size: 24px;
+    }
+
+    .option {
+        gap: 8px;
+    }
+
+    .nav-item2 {
+        gap: 10px;
+    }
+
+    .l1,
+    .l2,
+    .enroll,
+    .active-link {
+        font-size: 12px;
+        padding: 7px;
+    }
+
+
+    /* Hero Section */
+
+    .threat-hero {
+        min-height: 350px;
+        padding: 50px 6%;
+    }
+
+    .hero-label,
+    .section-label {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero-button,
+    .cta-button {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+
+    /* Introduction */
+
+    .threat-intro {
+        padding: 50px 6%;
+        gap: 25px;
+    }
+
+    .intro-content h2 {
+        font-size: 25px;
+    }
+
+    .intro-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* Section Headings */
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+
+    /* Cyber Threats */
+
+    .cyber-threats {
+        padding: 50px 6%;
+    }
+
+    .threat-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .threat-card,
+    .threat-card-inner,
+    .threat-card-front,
+    .threat-card-back {
+        min-height: 410px;
+    }
+
+    .threat-card-front,
+    .threat-card-back {
+        padding: 25px 22px;
+    }
+
+    .threat-card-front h3 {
+        font-size: 23px;
+    }
+
+    .threat-card-back h3 {
+        font-size: 21px;
+    }
+
+    .threat-card-front p,
+    .threat-card-back > p {
+        font-size: 13px;
+    }
+
+    .warning-signs li {
+        font-size: 12px;
+    }
+
+
+    /* Protection Section */
+
+    .protection-section {
+        padding: 50px 6%;
+    }
+
+    .protection-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .protection-card {
+        padding: 25px;
+    }
+
+    .protection-card h3 {
+        font-size: 18px;
+    }
+
+
+    /* Incident Response */
+
+    .incident-section {
+        padding: 50px 6%;
+        gap: 25px;
+    }
+
+    .incident-content h2 {
+        font-size: 26px;
+    }
+
+    .incident-content p {
+        font-size: 14px;
+    }
+
+    .incident-step {
+        grid-template-columns: 40px 1fr;
+        gap: 10px;
+        padding: 16px;
+    }
+
+    .incident-step h3 {
+        font-size: 15px;
+    }
+
+    .incident-step p {
+        font-size: 12px;
+    }
+
+
+    /* Ethical Responsibility */
+
+    .ethical-section {
+        padding: 50px 6%;
+    }
+
+    .ethical-content h2 {
+        font-size: 26px;
+    }
+
+    .ethical-content p {
+        font-size: 14px;
+    }
+
+
+    /* Final CTA */
+
+    .threat-cta {
+        padding: 50px 6%;
+    }
+
+    .threat-cta h2 {
+        font-size: 25px;
+    }
+
+    .threat-cta p {
+        font-size: 14px;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding: 35px 22px 20px;
+        gap: 25px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-brand h2 {
+        font-size: 26px;
+    }
+
+    .footer-links h3,
+    .footer-learning h3 {
+        font-size: 18px;
+    }
+
+    .footer-links a,
+    .footer-learning a {
+        font-size: 14px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
+
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,1028 @@
+
+/* =================================
+   ABOUT US PAGE - CYBERWISE
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0B172A;
+    color: #F1F6F8;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* =================================
+   HEADER AND NAVIGATION
+================================= */
+
+header {
+    width: 100%;
+}
+
+/* Navigation bar */
+
+nav {
+    width: 100%;
+    min-height: 75px;
+    padding: 12px 25px;
+
+    background-color: #052947;
+    border-radius: 0;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.30);
+
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 20px;
+
+    position: relative;
+}
+
+/* Left navigation section */
+
+.nav-item1 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    text-decoration: none;
+}
+
+/* CyberWise logo */
+
+.nav-item1 h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    font-weight: bold;
+    color: #5BC0BE;
+
+    margin: 0;
+}
+
+/* Navigation links container */
+
+.option {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    margin-left: 15px;
+}
+
+/* Right navigation section */
+
+.nav-item2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+
+    margin-right: 15px;
+    justify-self: end;
+}
+
+/* Navigation links */
+
+.l1,
+.l2,
+.about,
+.enroll {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+
+    border-radius: 30px;
+    padding: 10px;
+
+    border: none;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* Regular links */
+
+.l1,
+.l2 {
+    color: #4ab2d4;
+}
+
+.about {
+    background-color: #D5DCEB;
+    color:  #153653;
+}
+
+/* Enroll button */
+
+.enroll {
+    color: #153653;
+    background-color: #4ab2d4;
+}
+
+/* Hover effects */
+
+.about:hover {
+    background-color: white;
+}
+
+.l1:hover {
+    background-color: #FFFFFF;
+    color: #0B172A;
+}
+
+.l2:hover {
+    background-color: #184c5e;
+}
+
+.enroll:hover {
+    background-color: #FFFFFF;
+}
+
+
+/* =================================
+   SECTION 01 - ABOUT HERO
+================================= */
+
+.about-hero {
+    min-height: 350px;
+    width: 100%;
+    padding: 70px 10%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)
+        ),
+        url("../Images/about-us-hero.jfif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-bottom: 2px solid #5BC0BE;
+}
+
+.about-hero-content {
+    max-width: 800px;
+}
+
+.about-hero h1 {
+    color: #5BC0BE;
+    font-size: 45px;
+    margin: 0 0 20px;
+}
+
+.about-hero p {
+    color: #D5DCEB;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0 auto 30px;
+}
+
+.about-btn {
+    display: inline-block;
+    background-color: #5BC0BE;
+    color: #0B172A;
+    text-decoration: none;
+    padding: 13px 27px;
+    border-radius: 35px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background-color: #F1F6F8;
+}
+
+/* =================================
+   SECTION 02 - WHO WE ARE
+================================= */
+
+.about-intro {
+    padding: 75px 10%;
+    background-color: #10243B;
+}
+
+.about-intro-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-intro-text h2 {
+    color: #5BC0BE;
+    font-size: 32px;
+    margin: 0 0 25px;
+}
+
+.about-intro-text p {
+    color: #D5DCEB;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 0 17px;
+}
+
+.about-intro-card {
+    background-color: #052947;
+    border-left: 4px solid #5BC0BE;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.about-intro-card h3 {
+    color: #5BC0BE;
+    font-size: 23px;
+    margin: 0 0 15px;
+}
+
+.about-intro-card p {
+    color: #D5DCEB;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =================================
+   SECTION 03 - MISSION AND VISION
+================================= */
+
+.mission-section {
+    padding: 70px 10%;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)
+        ),
+        url("../Images/about-us-mission.jfif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.mission-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.mission-heading h2 {
+    color: #5BC0BE;
+    font-size: 32px;
+    margin: 0 0 15px;
+}
+
+.mission-heading p {
+    color: #D5DCEB;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.mission-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.mission-card {
+    background-color: rgba(16, 36, 59, 0.95);
+    border: 1px solid #35415F;
+    border-radius: 10px;
+    padding: 35px;
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    border-color: #5BC0BE;
+    transform: translateY(-5px);
+}
+
+.mission-card h3 {
+    color: #5BC0BE;
+    font-size: 24px;
+    margin: 0 0 18px;
+}
+
+.mission-card p {
+    color: #D5DCEB;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =================================
+   SECTION 04 - CORE VALUES
+================================= */
+
+.values-section {
+    padding: 70px 8%;
+    background-color: #10243B;
+}
+
+.values-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.values-heading h2 {
+    color: #5BC0BE;
+    font-size: 32px;
+    margin: 0 0 15px;
+}
+
+.values-heading p {
+    color: #D5DCEB;
+    font-size: 16px;
+    margin: 0;
+}
+
+.values-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.value-card {
+    background-color: #052947;
+    border: 1px solid #35415F;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    border-color: #5BC0BE;
+    transform: translateY(-5px);
+}
+
+.value-card h3 {
+    color: #5BC0BE;
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 0 0 15px;
+}
+
+.value-card p {
+    color: #D5DCEB;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =================================
+   SECTION 05 - WHAT WE OFFER
+================================= */
+
+.offer-section {
+    padding: 70px 10%;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)
+        ),
+        url("../Images/about-us-explore.jfif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.offer-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.offer-heading h2 {
+    color: #5BC0BE;
+    font-size: 32px;
+    margin: 0 0 15px;
+}
+
+.offer-heading p {
+    color: #D5DCEB;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.offer-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.offer-card {
+    background-color: rgba(16, 36, 59, 0.95);
+    border: 1px solid #35415F;
+    border-radius: 10px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    border-color: #5BC0BE;
+    transform: translateY(-5px);
+}
+
+.offer-card h3 {
+    color: #5BC0BE;
+    font-size: 21px;
+    margin: 0 0 15px;
+}
+
+.offer-card p {
+    color: #D5DCEB;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+
+/* =================================
+   UNIVERSITY LOCATION
+================================= */
+
+.location-section {
+    padding: 75px 10%;
+    background-color: #10243B;
+}
+
+.location-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.location-heading h2 {
+    font-size: 32px;
+    margin: 0 0 15px;
+}
+
+.location-heading p {
+    color: #B8C9DD;
+    line-height: 1.7;
+}
+
+.location-container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.5fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.location-details {
+    padding: 35px;
+    background-color: #0B172A;
+    border: 1px solid #35415F;
+    border-radius: 35px;
+}
+
+.location-details h3 {
+    color: #5BC0BE;
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.location-details p {
+    color: #B8C9DD;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.location-button {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #5BC0BE;
+    color: #0B172A;
+    border-radius: 35px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.location-button:hover {
+    background-color: #FFFFFF;
+}
+
+.map-container {
+    overflow: hidden;
+    border: 2px solid #5BC0BE;
+    border-radius: 35px;
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    height: 350px;
+    border: 0;
+}
+
+
+/* =================================
+   SECTION 06 - CLOSING CTA
+================================= */
+
+.about-cta {
+    padding: 75px 10%;
+    background-color: rgba(16, 36, 59, 0.95);
+    text-align: center;
+    border-top: 2px solid #5BC0BE;
+}
+
+.about-cta h2 {
+    color: #5BC0BE;
+    font-size: 32px;
+    margin: 0 0 18px;
+}
+
+.about-cta p {
+    color: #D5DCEB;
+    max-width: 700px;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 auto 30px;
+}
+
+/* Section 06: Footer */
+
+.footer {
+    background-color: #052947;
+    width: 100%;
+    padding: 50px 60px 20px;
+    border-top: 2px solid #4ab2d4;
+
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+
+    color: white;
+}
+
+/* Footer Main Content */
+
+.footer-content {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+
+    gap: 60px;
+}
+
+/* Brand Information */
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-brand h2 {
+    color: #4ab2d4;
+    font-size: 30px;
+    margin: 0;
+}
+
+.footer-brand h4 {
+    color: white;
+    margin: 0;
+    font-size: 16px;
+}
+
+.footer-brand p {
+    color: #D5DCEB;
+    line-height: 1.7;
+    max-width: 350px;
+    margin: 0;
+}
+
+/* Footer Links */
+
+.footer-links,
+.footer-learning {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.footer-links h3,
+.footer-learning h3 {
+    color: #4ab2d4;
+    font-size: 20px;
+    margin: 0 0 8px;
+}
+
+.footer-links a,
+.footer-learning a {
+    color: #D5DCEB;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effects */
+
+.footer-links a:hover,
+.footer-learning a:hover {
+    color: #FFFFFF;
+    transform: translateX(5px);
+}
+
+/* Copyright Section */
+
+.footer-bottom {
+    border-top: 1px solid #35415F;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #D5DCEB;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+
+/* =================================
+   RESPONSIVE DESIGN - ABOUT US PAGE
+================================= */
+
+
+/* =================================
+   TABLETS AND SMALL LAPTOPS
+   Screens up to 1100px
+================================= */
+
+@media (max-width: 1100px) {
+
+    /* Navigation */
+
+    nav {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 15px;
+    }
+
+    .nav-item1 {
+        justify-content: center;
+    }
+
+    .option {
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .nav-item2 {
+        justify-self: center;
+        justify-content: center;
+        margin-right: 0;
+    }
+
+    /* About Introduction */
+
+    .about-intro-content {
+        grid-template-columns: 1.5fr 1fr;
+        gap: 30px;
+    }
+
+    /* Core Values */
+
+    .values-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* University Location */
+
+    .location-container {
+        grid-template-columns: 1fr 1.5fr;
+    }
+
+    /* Footer */
+
+    .footer-content {
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 35px;
+    }
+}
+
+
+/* =================================
+   TABLETS
+   Screens up to 768px
+================================= */
+
+@media (max-width: 768px) {
+
+    /* General Section Spacing */
+
+    .about-intro,
+    .mission-section,
+    .values-section,
+    .offer-section,
+    .location-section,
+    .about-cta {
+        padding: 55px 7%;
+    }
+
+    /* Hero Section */
+
+    .about-hero {
+        min-height: 300px;
+        padding: 55px 7%;
+    }
+
+    .about-hero h1 {
+        font-size: 36px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+
+    /* About Introduction */
+
+    .about-intro-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-intro-text h2 {
+        font-size: 28px;
+    }
+
+    /* Mission and Vision */
+
+    .mission-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Core Values */
+
+    .values-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    /* What We Offer */
+
+    .offer-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* University Location */
+
+    .location-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .location-details {
+        padding: 30px;
+    }
+
+    .map-container iframe {
+        height: 320px;
+    }
+
+    /* Section Headings */
+
+    .mission-heading h2,
+    .values-heading h2,
+    .offer-heading h2,
+    .location-heading h2,
+    .about-cta h2 {
+        font-size: 28px;
+    }
+
+    /* Footer */
+
+    .footer {
+        padding: 45px 7% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* =================================
+   MOBILE PHONES
+   Screens up to 480px
+================================= */
+
+@media (max-width: 480px) {
+
+    /* Navigation */
+
+    nav {
+        padding: 15px;
+    }
+
+    .nav-item1 {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-item1 h3 {
+        font-size: 24px;
+    }
+
+    .option {
+        gap: 8px;
+    }
+
+    .nav-item2 {
+        gap: 10px;
+    }
+
+    .l1,
+    .l2,
+    .about,
+    .enroll {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    /* Hero Section */
+
+    .about-hero {
+        min-height: 280px;
+        padding: 45px 6%;
+    }
+
+    .about-hero h1 {
+        font-size: 29px;
+    }
+
+    .about-hero p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .about-btn {
+        padding: 11px 20px;
+        font-size: 14px;
+    }
+
+    /* General Section Spacing */
+
+    .about-intro,
+    .mission-section,
+    .values-section,
+    .offer-section,
+    .location-section,
+    .about-cta {
+        padding: 45px 6%;
+    }
+
+    /* About Introduction */
+
+    .about-intro-text h2 {
+        font-size: 25px;
+    }
+
+    .about-intro-text p {
+        font-size: 14px;
+    }
+
+    .about-intro-card {
+        padding: 22px;
+    }
+
+    .about-intro-card h3 {
+        font-size: 20px;
+    }
+
+    /* Mission and Vision */
+
+    .mission-heading h2,
+    .values-heading h2,
+    .offer-heading h2,
+    .location-heading h2,
+    .about-cta h2 {
+        font-size: 25px;
+    }
+
+    .mission-heading p,
+    .values-heading p,
+    .offer-heading p,
+    .location-heading p {
+        font-size: 14px;
+    }
+
+    .mission-card {
+        padding: 25px;
+    }
+
+    .mission-card h3 {
+        font-size: 21px;
+    }
+
+    .mission-card p {
+        font-size: 14px;
+    }
+
+    /* Core Values */
+
+    .values-content {
+        grid-template-columns: 1fr;
+    }
+
+    .value-card {
+        padding: 25px 20px;
+    }
+
+    /* What We Offer */
+
+    .offer-card {
+        padding: 25px;
+    }
+
+    .offer-card h3 {
+        font-size: 19px;
+    }
+
+    .offer-card p {
+        font-size: 14px;
+    }
+
+    /* University Location */
+
+    .location-details {
+        padding: 25px;
+    }
+
+    .location-details h3 {
+        font-size: 20px;
+    }
+
+    .location-details p {
+        font-size: 14px;
+    }
+
+    .location-button {
+        font-size: 14px;
+        padding: 11px 17px;
+    }
+
+    .map-container iframe {
+        height: 260px;
+    }
+
+    /* Closing CTA */
+
+    .about-cta p {
+        font-size: 14px;
+    }
+
+    /* Footer */
+
+    .footer {
+        padding: 40px 6% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-brand h2 {
+        font-size: 26px;
+    }
+
+    .footer-links h3,
+    .footer-learning h3 {
+        font-size: 18px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
